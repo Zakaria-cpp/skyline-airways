@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyLine Airways — My Bookings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="login-wrap">
+  <div class="login-html">
+    <div class="logo">
+      <div class="logo-icon">✈</div>
+      <div class="logo-name">SKYLINE</div>
+      <div class="logo-sub">AIRWAYS</div>
+    </div>
+    <div class="divider"></div>
+    <h2>My Bookings</h2>
+
+    <div id="bookings-list">
+      <p class="loading">Loading your bookings...</p>
+    </div>
+
+    <a href="search.html" class="back-link">← Search New Flight</a>
+  </div>
+</div>
+<script src="bookings-script.js"></script>
+<script src="stars.js"></script>
+</body>
+</html>

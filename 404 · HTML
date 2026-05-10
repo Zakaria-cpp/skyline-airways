@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyLine Airways — Not Found</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="login-wrap">
+  <div class="login-html">
+    <div class="logo">
+      <div class="logo-icon">✈</div>
+      <div class="logo-name">SKYLINE</div>
+      <div class="logo-sub">AIRWAYS</div>
+    </div>
+    <div class="divider"></div>
+    <div class="not-found">
+      <div class="big">🌌</div>
+      <h3>Lost in Space</h3>
+      <p>This page doesn't exist.<br>Looks like your flight took a wrong turn!</p>
+      <button class="button" onclick="window.location.href='index.html'">✦ Back to Home</button>
+    </div>
+  </div>
+</div>
+<script src="stars.js"></script>
+</body>
+</html>

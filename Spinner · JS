@@ -1,0 +1,15 @@
+function setLoading(btn, loading, text) {
+  if (loading) {
+    btn.disabled = true;
+    btn.dataset.orig = btn.value || btn.textContent;
+    const val = '<span class="spinner"></span>' + (text || "Loading...");
+    if (btn.tagName === 'INPUT') { btn.value = text || "Loading..."; btn.style.opacity = "0.7"; }
+    else { btn.innerHTML = val; }
+  } else {
+    btn.disabled = false;
+    btn.style.opacity = "";
+    const orig = btn.dataset.orig || "";
+    if (btn.tagName === 'INPUT') btn.value = orig;
+    else btn.textContent = orig;
+  }
+}
